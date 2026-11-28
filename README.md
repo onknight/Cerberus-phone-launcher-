@@ -43,4 +43,6 @@ Build with Android Studio and sideload. For a release copy use Build > Generate 
 - Google Discover is not supported (Google only allows it through companion apps that can break with Google app updates); the RSS feed is the news screen.
 - Some sites change or remove their RSS addresses. If a feed stops loading, the news screen says which one.
 - No app icons on home pages yet (widgets, clock and weather only).
-- Not compiled by its author yet: the first Android Studio build is the real test.
+
+
+What's New in 1.3  I hoping to add icon packs next in the next few weeks
