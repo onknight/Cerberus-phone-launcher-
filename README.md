@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="docs/banner.jpg" alt="https://github.com/onknight/Cerberus-phone-launcher-/blob/main/Ad.png" width="100%">
+  <img src="https://github.com/onknight/Cerberus-phone-launcher-/blob/main/Ad.png?raw=true" alt="Cerberus Launcher Banner" width="100%">
 </p>
-
 <p align="center">
   <b>A fast, good-looking home screen for Android phones and tablets.</b><br>
   From Onknight Studios.
