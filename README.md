@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="https://github.com/onknight/Cerberus-phone-launcher-/blob/main/Ad.png?raw=true" alt="Cerberus Launcher Banner" width="100%">
+  <img src="Ad.png" alt="Cerberus Launcher" width="100%">
 </p>
+
 <p align="center">
   <b>A fast, good-looking home screen for Android phones and tablets.</b><br>
   From Onknight Studios.
@@ -19,12 +20,15 @@ Cerberus Launcher swaps your phone's home screen for one you arrange yourself: p
 
 It's the phone and tablet companion to **Onknight Launcher** for Android TV, and a separate app.
 
+> 🧪 **This is the free test version, and testers are wanted.** Install it, use it every day, and [tell us what breaks](https://github.com/onknight/Cerberus-phone-launcher-/issues). The 1.x test builds stay free. Version 3.0 will be the paid release.
+
 ## Contents
 
 - [Highlights](#highlights)
 - [Quick guide](#quick-guide)
 - [All features](#all-features)
 - [Install](#install)
+- [Testing and feedback](#testing-and-feedback)
 - [Your privacy](#your-privacy)
 - [Known limits](#known-limits)
 - [Project layout](#project-layout)
@@ -103,6 +107,10 @@ It's the phone and tablet companion to **Onknight Launcher** for Android TV, and
 
 ## Install
 
+**The easy way:** download the latest `.apk` from the [Releases page](https://github.com/onknight/Cerberus-phone-launcher-/releases), open it on your phone or tablet, and allow installs from that app if Android asks. Then open Cerberus and go to the home menu > **Home settings** > **Set as home app**.
+
+**Build it yourself:**
+
 1. Open the project in **Android Studio**.
 2. Choose **Build > Build APK(s)**.
 3. Copy `app/build/outputs/apk/debug/app-debug.apk` to your phone or tablet and open it to install.
@@ -113,6 +121,15 @@ It's the phone and tablet companion to **Onknight Launcher** for Android TV, and
 **Needs:** Android 8.0 or newer. Tested on a OnePlus 13 and a BPad 10 (Android 14).
 
 Cerberus asks to see all installed apps (the `QUERY_ALL_PACKAGES` permission) so it can list them. That makes it a sideload app rather than a Play Store one.
+
+## Testing and feedback
+
+Found a bug, or have an idea? [Open an issue](https://github.com/onknight/Cerberus-phone-launcher-/issues) and include:
+
+- your device and Android version (for example, OnePlus 13, Android 15)
+- the Cerberus version (home menu > **Home settings** > **About**)
+- what you did, what you expected, and what happened instead
+- a screenshot if you can (they help the most)
 
 ## Your privacy
 
@@ -152,10 +169,12 @@ app/src/main/java/studio/onknight/cerberus/
   IconPack.java       reads Play Store icon packs
   MenuIcons.java      menu icons drawn in code
   Backup.java         backup and restore file
+Ad.png                the banner at the top of this page
 docs/
-  banner.jpg          the Cerberus artwork above
   icon-512.png        app icon
 ```
+
+Licensed under the MIT licence (see `LICENSE`) for the free 1.x test builds.
 
 Native Java with the UI built in code (no layout XML) and no third-party libraries. AGP 8.7.3, Gradle 8.9, compileSdk 35, targetSdk 35, minSdk 26.
 
