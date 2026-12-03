@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.jpg" alt="Cerberus Launcher" width="100%">
+  <img src="docs/banner.jpg" alt="https://github.com/onknight/Cerberus-phone-launcher-/blob/main/Ad.png" width="100%">
 </p>
 
 <p align="center">
